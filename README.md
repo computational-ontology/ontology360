@@ -4,7 +4,7 @@ Public website of **Ontology 360** — the research matrix of the Computational 
 
 One project, three sites: **Matrix** (this site) · **Project** ([computational-ontology.com](https://computational-ontology.com)) · **Platform** ([constitutionsplus.com](https://constitutionsplus.com)).
 
-Static pages, inline CSS, self-hosted fonts (`fonts/`, OFL), no third-party code, no trackers — the same white-box practice as the project site. Visual direction “Cartography” (3 Sep 2026): white, hard rules, big type, the chain drawn as a route; the ring is the mid-page peak. Served by GitHub Pages at `ontology360.it`.
+Static pages, inline CSS, self-hosted fonts (`fonts/`, OFL), no third-party code or trackers (anonymous, cookieless Matomo statistics self-hosted at stats.computational-ontology.com) — the same white-box practice as the project site. Visual direction “Cartography” (3 Sep 2026): white, hard rules, big type, the chain drawn as a route; the ring is the mid-page peak. Served by GitHub Pages at `ontology360.it`.
 
 ## Contents
 
